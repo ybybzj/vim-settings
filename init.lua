@@ -11,6 +11,7 @@ local function safe_require(module)
   end
 end
 
+safe_require("config.rex-resume")
 safe_require("config.opts")
 safe_require("config.keymaps")
 safe_require("config.autocmds")
